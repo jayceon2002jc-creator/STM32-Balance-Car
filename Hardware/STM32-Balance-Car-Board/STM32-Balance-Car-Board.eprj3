@@ -1,0 +1,87 @@
+{
+  "name": "STM32两轮自平衡小车底板",
+  "owner_uuid": "f44f6e13de834f28ac5c7bfc37e2271c",
+  "creator_uuid": "f44f6e13de834f28ac5c7bfc37e2271c",
+  "created_at": "2026-11-23 16:21:01",
+  "updated_at": "2026-12-03 13:40:00",
+  "modifier_uuid": "f44f6e13de834f28ac5c7bfc37e2271c",
+  "content": "<p><strong>基于 STM32F103C8T6 的两轮自平衡小车扩展底板（100×60mm 双层 PCB）</strong></p><p>集成 7.4V 锂电池多级稳压接口（5V DC-DC + 3.3V LDO）、TB6612FNG 双路直流编码电机驱动、MPU6050 六轴姿态传感、NRF24L01 2.4G 无线数传、HC-04 蓝牙调参接口、0.96 寸 OLED 显示与 4 路独立按键，预留 M3 电机支架安装孔直接兼作车体结构底板。</p>",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "c9c32385b14b8b25",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "config": {
+    "defaultSheet": "c9c32385b14b8b25",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE"
+        }
+      }
+    }
+  },
+  "profile": {
+    "boards": {
+      "ec34ebbeacb81058": {
+        "uuid": "ec34ebbeacb81058",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "cfc641dbc4ab3842": {
+        "uuid": "cfc641dbc4ab3842",
+        "name": "Schematic1",
+        "board": "ec34ebbeacb81058",
+        "source": "",
+        "version": "1795423493771",
+        "updateTime": 1795423493771
+      }
+    },
+    "sheets": {
+      "a77a0603e2271623": {
+        "uuid": "a77a0603e2271623",
+        "title": "P1",
+        "schematic_uuid": "cfc641dbc4ab3842",
+        "zIndex": 2,
+        "source": "",
+        "version": "1795423493771",
+        "updateTime": 1795423493771
+      }
+    },
+    "pcbs": {
+      "06b90d8a46343c38": {
+        "uuid": "06b90d8a46343c38",
+        "title": "PCB1",
+        "board": "ec34ebbeacb81058",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1795422593765",
+        "updateTime": 1795422593765
+      }
+    },
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "f44f6e13de834f28ac5c7bfc37e2271c"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  }
+}
